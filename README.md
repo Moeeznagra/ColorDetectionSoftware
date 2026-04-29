@@ -1,5 +1,6 @@
 # Color Detection Software
 <img width="992" height="622" alt="image" src="https://github.com/user-attachments/assets/92ff099e-c4c9-40eb-bf91-050ed52aa3e2" />
+<br>
 
 A Python-based desktop application that detects and extracts the dominant color palette from any image. Built with Tkinter for an intuitive graphical user interface, this tool helps designers, developers, and artists identify the top 10 colors present in their images.
 
